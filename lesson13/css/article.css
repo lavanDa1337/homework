@@ -1,0 +1,202 @@
+@media (width <=1242px) {
+  .container {
+    max-width: 900px;
+  }
+
+  .button-play-1 {
+    top: 46%;
+    left: 49%;
+  }
+}
+
+@media (width <=992px) {
+  .container {
+    max-width: 768px;
+  }
+
+  .gym-img-1::before {
+    display: none;
+  }
+
+  .article-h1 {
+    font-size: 34px;
+    padding-right: 45%;
+  }
+
+  .article-text {
+    font-size: 14px;
+  }
+
+  .gym-img {
+    width: 768px;
+    height: 410px;
+  }
+  .arc-medium {
+    font-size: 24px;
+  }
+
+  .button-play-1 {
+    top: 46%;
+    left: 49%;
+  }
+
+  .button-play-1:hover {
+    opacity: 0.7;
+    top: 43%;
+    left: 47%;
+    transform: scale(120%);
+    border: 1px solid #4b4a4a8f;
+    background-color: #302f2f56;
+    border-radius: 50%;
+    padding: 24px;
+    box-sizing: border-box;
+  }
+
+  .button:hover {
+    opacity: 0.85;
+  }
+}
+
+@media (width <=792px) {
+  .article {
+    margin-top: 40px;
+    margin-bottom: 40px;
+  }
+
+  .container {
+    max-width: 576px;
+  }
+
+  .article-h1 {
+    font-size: 34px;
+    padding-right: 27%;
+  }
+
+  .gym-img {
+    width: 578px;
+    height: 308px;
+    margin-bottom: 30px;
+  }
+
+  .button-play-1:hover {
+    opacity: 0.7;
+    top: 42%;
+    left: 46.5%;
+    transform: scale(120%);
+    border: 1px solid #4b4a4a8f;
+    background-color: #302f2f56;
+    border-radius: 50%;
+    padding: 24px;
+    box-sizing: border-box;
+  }
+
+  .button:hover {
+    opacity: 0.85;
+  }
+
+  .arc-fitlife {
+    margin-bottom: 40px;
+  }
+
+  .arc-ul {
+    margin-bottom: 60px;
+  }
+}
+
+@media (width <=576px) {
+  .container {
+    max-width: 375px;
+  }
+
+  .phone-text {
+    font-size: 8px;
+  }
+
+  .phone-link {
+    font-size: 10px;
+  }
+
+  .article {
+    margin-top: 30px;
+    margin-bottom: 20px;
+  }
+
+  .article-h1 {
+    font-size: 28px;
+    padding-right: 8%;
+  }
+
+  .article-text {
+    font-size: 12px;
+  }
+
+  .arc-medium {
+    font-size: 18px;
+  }
+
+  .gym-img {
+    width: 372px;
+    height: 198px;
+    margin-bottom: 30px;
+  }
+
+  .button-play-1 {
+    top: 38%;
+    left: 48%;
+  }
+
+  .button-play-1:hover {
+    opacity: 0.7;
+    top: 32.5%;
+    left: 44.5%;
+    transform: scale(120%);
+    border: 1px solid #4b4a4a8f;
+    background-color: #302f2f56;
+    border-radius: 50%;
+    padding: 24px;
+    box-sizing: border-box;
+  }
+
+  .button:hover {
+    opacity: 0.85;
+  }
+}
+
+@media (width <=375px) {
+  .container {
+    max-width: 300px;
+  }
+
+  .article-h1 {
+    font-size: 24px;
+    padding-right: 1%;
+  }
+
+  .article-text {
+    font-size: 10px;
+  }
+
+  .gym-img {
+    width: 302px;
+    height: 154px;
+    margin-bottom: 10px;
+  }
+
+  .arc-medium {
+    font-size: 14px;
+  }
+
+  .arc-item {
+    margin-bottom: 4px;
+    align-items: center;
+  }
+
+  .arc-ul {
+    margin-bottom: 30px;
+  }
+
+  .gym-video {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+}
