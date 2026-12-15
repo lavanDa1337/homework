@@ -1,0 +1,44 @@
+@media (width <= 768px) {
+  .article-h1 {
+    font-size: 46px;
+  }
+
+  .arc-fitlife {
+    margin-bottom: 60px;
+  }
+
+  .arc-medium {
+    margin-bottom: 30px;
+    font-size: 32px;
+  }
+
+  .gym-img-1::before {
+    display: none;
+  }
+
+  .button-play-1 {
+    top: 43%;
+  }
+
+  .button-play-1:hover {
+    top: 40%;
+    left: 48%;
+  }
+}
+
+@media (width <= 576px) {
+  .article-h1 {
+    font-size: 42px;
+  }
+
+  .article {
+    margin-top: 60px;
+    margin-bottom: 80px;
+  }
+
+  .arc-medium {
+    margin-top: inherit;
+    margin-bottom: 40px;
+    font-size: 32px;
+  }
+}
